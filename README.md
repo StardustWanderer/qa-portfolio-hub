@@ -6,13 +6,6 @@
 
 > **Быстрый переход:** [Автоматизация на Java](#автоматизация-тестирования-на-java) · [Ручное тестирование](#ручное-тестирование) · [Java Core](#java-core) · [Навыки и инструменты](#навыки-и-инструменты)
 
-![Java 11](https://img.shields.io/badge/Java-11-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JUnit 4](https://img.shields.io/badge/JUnit-4-25A162?style=flat-square)
-![Mockito](https://img.shields.io/badge/Mockito-mocking-78A641?style=flat-square)
-![Selenium](https://img.shields.io/badge/Selenium-WebDriver-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![REST Assured](https://img.shields.io/badge/REST-Assured-2C7FB8?style=flat-square)
-![Postman](https://img.shields.io/badge/Postman-API_testing-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
 Материалы по ручному тестированию размещены на Google Drive. Репозитории автоматизации и Java Core доступны на GitHub. Все работы являются учебными проектами.
 
 ---
