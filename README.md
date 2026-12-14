@@ -44,8 +44,8 @@ UI-автотесты регистрации, авторизации и вкла
 | Проект | Что проверялось и реализовано | Результат / технологии |
 |---|---|---|
 | [Sprint 4 — UI-автоматизация Яндекс Самоката](https://github.com/StardustWanderer/Sprint_4) | FAQ, оформление заказа и финальное модальное окно; Page Object Model, явные ожидания, параметризация | 2 параметризованных метода, 10 запусков на браузер; Java 11, Selenium WebDriver, JUnit 4, Maven |
-| [Sprint 6 — Unit-тестирование](https://github.com/StardustWanderer/Sprint_6) | Изоляция зависимостей, моки, стабы, шпионы, параметризованные тесты и проверка исключений | 100% покрытия четырёх целевых классов; Java 11, JUnit 4, Mockito, JaCoCo, Maven |
-| [Sprint 7 — API-автоматизация Яндекс Самоката](https://github.com/StardustWanderer/Sprint_7) | Реализовано 12 тестовых методов: создание и авторизация курьеров, создание заказов с разными вариантами цвета, получение списка заказов | Java 11, JUnit 4, REST Assured, Allure, JavaFaker, Gson, Lombok, Maven |
+| [Sprint 6 — Unit-тестирование](https://github.com/StardustWanderer/Sprint_6) | Изоляция зависимостей, моки, стабы, шпионы, параметризованные тесты и проверка исключений | 14 тестовых методов, 100% покрытия четырёх тестируемых классов; Java 11, JUnit 4, Mockito, JaCoCo, Maven |
+| [Sprint 7 — API-автоматизация Яндекс Самоката](https://github.com/StardustWanderer/Sprint_7) | Создание и авторизация курьеров, создание заказов с разными вариантами цвета, получение списка заказов |12 тестовых методов; Java 11, JUnit 4, REST Assured, Allure, JavaFaker, Gson, Lombok, Maven |
 
 ---
 
