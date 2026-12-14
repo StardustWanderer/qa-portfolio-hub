@@ -25,6 +25,7 @@ Unit-тестирование класса `Burger` с JUnit 4 и Mockito: пр�
 
 Автоматизация позитивных и негативных сценариев регистрации, авторизации и создания заказов. Реализованы получение актуальных ID ингредиентов, генерация пользователей и очистка тестовых данных.
 
+**Результат:** реализовано 10 тестовых методов.
 **Технологии:** Java 11, JUnit 4, REST Assured, Allure, AspectJ Weaver, JavaFaker, Gson, Lombok, Maven.
 
 #### [Diplom_3 — UI-автоматизация Stellar Burgers](https://github.com/StardustWanderer/Diplom_3)
